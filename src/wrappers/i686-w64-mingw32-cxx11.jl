@@ -10,7 +10,7 @@ JLLWrappers.@declare_executable_product(llvm_config)
 JLLWrappers.@declare_executable_product(clang)
 JLLWrappers.@declare_executable_product(opt)
 JLLWrappers.@declare_executable_product(llc)
-JLLWrappers.@declare_library_product(libllvm, "libLLVM-23jl.dll")
+JLLWrappers.@declare_library_product(libllvm, "libLLVM-20jl.dll")
 JLLWrappers.@declare_executable_product(llvm_mca)
 JLLWrappers.@declare_library_product(mlir, "libMLIR.dll")
 JLLWrappers.@declare_library_product(mlir_c, "libMLIR-C.dll")
@@ -53,7 +53,7 @@ function __init__()
 
     JLLWrappers.@init_library_product(
         libllvm,
-        "bin\\libLLVM-23jl.dll",
+        "bin\\libLLVM-20jl.dll",
         nothing,
     )
 
