@@ -52,7 +52,7 @@ function __init__()
 
     JLLWrappers.@init_library_product(
         libllvm,
-        "lib/libLLVM-18jl.dylib",
+        "lib/libLLVM.dylib",
         nothing,
     )
 
