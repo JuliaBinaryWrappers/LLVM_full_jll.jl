@@ -1,164 +1,164 @@
 [[LLVM_full]]
 arch = "aarch64"
-git-tree-sha1 = "7f7aa4ccae672d23a2a9d0c256532e742eeb047a"
+git-tree-sha1 = "adfa1c1451e1effa46da2ab8c9149018e2fb43ef"
 os = "macos"
 
     [[LLVM_full.download]]
-    sha256 = "d1891e0735c0ba4e93d3c7db641c16a00a360a0cfa1450649c1d448c3ab81e5c"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.aarch64-apple-darwin.tar.gz"
+    sha256 = "e09220eb4ad84cdaa1b6ea7eb734f67798d21dc57a139357699e11580452d4b5"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.aarch64-apple-darwin.tar.gz"
 [[LLVM_full]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1c7a0c7638399fbb0c189c8d801645a663ba94a5"
+git-tree-sha1 = "441cea837d49943b596004b8a3569f7955f91233"
 libc = "glibc"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "624be5e49fa0d339a5a57fd65ecbc99febffa2178fb03f128b8d89983cb5828a"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "0e38aac415c79c0a1a3ae60ad9547dd75dce7095a157ebac8c4356a5dd5f0cf1"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.aarch64-linux-gnu-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3780d0fa52e073e6853ca615186d273b5838ac63"
+git-tree-sha1 = "4bf33c0d7dd391ef14de91f3a87e1b3aa1a4b3e8"
 libc = "musl"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "2668c78427cd029a323926ca8a0084a96de73dd351712152369a932dc2e8a8b1"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "be3e78505b7eed55321bae1ff96fdb931093f8c09393e8b8bcd5d3e07e8a2943"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.aarch64-linux-musl-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "aarch64"
-git-tree-sha1 = "d13fef2eb6052e383731975e58d9169887ae35cf"
+git-tree-sha1 = "80dcdca70ef8e90df472fee14f9f0423e1fafc45"
 os = "freebsd"
 
     [[LLVM_full.download]]
-    sha256 = "ea6d51a2cb3028492ee6e585ad554ab5314d504d3b47f2f4ae764813e2c7e9cb"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "1478f0e38e60043a9fbcc42b5bd500593cf0c54257d0c503e153af0b854a8b70"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.aarch64-unknown-freebsd.tar.gz"
 [[LLVM_full]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d5c635f1715157e942c064afda6f92f883cd5d90"
+git-tree-sha1 = "4c47483cad7220f1bda813ec2c8d0de5ed97c3b6"
 libc = "glibc"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "f572b4c31146a17f3d4f71fd13159538e2decb7ecd7d0f120ee440c4193aeff0"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "4c52055775821ded22fbf9097c6b45798f1c2ca7b1b56f0c1b09c8213e3c4681"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7c47415119f5a61e4ba40b68d1208bfc3d208de1"
+git-tree-sha1 = "eb69201d586f0db9a0e0ca915c0f03f0971e3acd"
 libc = "musl"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "0f36f26a0bfde6701e88894191dc9da2f1279f29b4b8de8a0fe9d83dd4eb121f"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "363d57687dc9af0bcbc5802852f9e8992b1658e86020accfd26c54e032ef3522"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6cbce9b838926bf0cb9a26d3f738a4430b167eb6"
+git-tree-sha1 = "280cba8c1c3fb1ae01112f1627f57a3ec8826b77"
 libc = "glibc"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "98288f41dcab677d0902ff3a56b1cfbb0a3519cae45e443e75eb124670de1671"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "d8e180a3c76a1898cbbfde34808a99a39b276cd3314ed48c13b047da4bf97087"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3027a864dac0ee4c389f9169ff0cf92cf8ee95b4"
+git-tree-sha1 = "95fccc5fe7c75f27752a5bafc30f4ac32d305ea2"
 libc = "musl"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "ed202a399ecf9d42b38b390504689eccd8596164a4b6b1838dcdfc51fde9cecc"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "34f00a7b009317327936909af62483ada117f98cae4b5e39ecfc180d1cf3c362"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b0deb75d1329520f62a8f8a5940dbcb4abf36534"
+git-tree-sha1 = "5566938fe64e00ae2862be5ac2633d0f417fbec1"
 libc = "glibc"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "d3d9dfe2606edc30781280ce4f05bc088367eca33ffe34744b98d3b6cb4edf86"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "47859e063c718f41b9e9def84b4ec1225e69911d9b913e25882b929db40ad92d"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.i686-linux-gnu-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c84e0ae09b0616c21aa90e93236b6553f3157128"
+git-tree-sha1 = "bd196597769dbc09634d3b92ed1e8487a85e3881"
 os = "windows"
 
     [[LLVM_full.download]]
-    sha256 = "5a6ccecc4234d24db5a6a7a4050cd28a7d401fac17f4be039c49b46776ed889e"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "cde0dd2547e21bd319593f0b277f37ab075103b0354a9626a8e327fb73126968"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.i686-w64-mingw32-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f72c048757c5048f87a1f1659e6a5310de63429b"
+git-tree-sha1 = "338e41030a8728c75be6b732e3a118cec5cc2b6e"
 libc = "glibc"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "4eb72885c94578743f5408d73bc2c02ee20f7eafe2f6d95a484feab99ab79122"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "21379d1bd413cbd67ddbf1fdd3fe0817cd26117f8b3c2ad1bcc1a90eecd5105a"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "289b1bfd676ba8deccaec7bf210936a7fc06ffea"
+git-tree-sha1 = "69900257e00211209846e7be8c40e7b094168ef7"
 libc = "glibc"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "d2f8cf87d549ff23f4b8bc437a024bb8822153807af80bdb1f117180e303af30"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "5c68da3b8e01f661f995e3da2e56fd767a245de6d3c71666779ecc547a96f662"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.riscv64-linux-gnu-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "x86_64"
-git-tree-sha1 = "c82c5f315c3c6b7423fdb7e4035d9358a0028665"
+git-tree-sha1 = "4ab1a3c823d7a1e571eb19b734ea49dd3b27bea8"
 os = "macos"
 
     [[LLVM_full.download]]
-    sha256 = "39191a9e77b67b0463657faafd6c767c538b1d46caac1fed5bcb34046a152520"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.x86_64-apple-darwin.tar.gz"
+    sha256 = "5d2b32ef191a3ca37fa1800d12fd9e401441122f03799aa47804d0f566590f6d"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.x86_64-apple-darwin.tar.gz"
 [[LLVM_full]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7c66e001369fb92607d815b4a036c9a8583e70ff"
+git-tree-sha1 = "f7917ff02b2f6cca78bc98abbd736076d8bb29ae"
 libc = "glibc"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "6124aa3c4c4f8af312c366ad9d7c8bf366680d576c6e845487aa0a6a6f5abf4d"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "47f67d2de14fdebe287f2dc4e63cf2bb5fd47c286724476340920d9218bd5c49"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.x86_64-linux-gnu-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "faa6ae0a31abc133ff6d7c335136c2b5f7a05c8c"
+git-tree-sha1 = "5e599ad86149d6dd8d30ec0f8a7017c2535fd746"
 libc = "musl"
 os = "linux"
 
     [[LLVM_full.download]]
-    sha256 = "8ce45f862c66075091c206e8df974fc2ac967bfd09b473aeb8ea4bca9ebe24dd"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "48367e44b8f678079947b917c0dd1ae645733159e02bd56d1dc08efad11bf17e"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.x86_64-linux-musl-cxx11.tar.gz"
 [[LLVM_full]]
 arch = "x86_64"
-git-tree-sha1 = "a6e01bff2d6b12f8e6f247fbae2c92475dab0069"
+git-tree-sha1 = "f55508a70960e04616cf6adcedba0e63daa4eca5"
 os = "freebsd"
 
     [[LLVM_full.download]]
-    sha256 = "835793858be506d44d9b6e22f33e8676911f9e3b57c75a8666182d5c5eae994d"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "5f9661e82aeccca461f979ec7503c24d9e7f1768088c417ac4e4c8fef6bd833a"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.x86_64-unknown-freebsd.tar.gz"
 [[LLVM_full]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e883592bd824b9242c56812d3e6190e838d7b500"
+git-tree-sha1 = "abc6449ed4177e16d7bf0011aaf8ec407ba39aff"
 os = "windows"
 
     [[LLVM_full.download]]
-    sha256 = "573a664deb0b84ec61419fad0ceb55fe25f3ed2f83df45e442521719a396b875"
-    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v15.0.7+17/LLVM_full.v15.0.7.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "fe3448dfeaec64c95272558e2f7ee538761fe99938b0a0f40745ec0badab8705"
+    url = "https://github.com/JuliaBinaryWrappers/LLVM_full_jll.jl/releases/download/LLVM_full-v18.1.7+9/LLVM_full.v18.1.7.x86_64-w64-mingw32-cxx11.tar.gz"
